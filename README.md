@@ -14,16 +14,6 @@ I keep applications running for the teams that build them. At **Komerční banka
 - Studying Software Development at Unicorn University
 - On the way to Kubestronaut: KCNA done, four certs to go
 
-#### Path
-
-```text
-2021  Liberal Arts & Humanities      Charles University
-2022  Data Operator & Administrator  Komerční banka
-2023  Applied Informatics            Czech University of Life Sciences Prague
-2024  SRE / DevOps Engineer          Komerční banka
-2025  Software Development           Unicorn University
-```
-
 #### Toolbox
 
 `Kubernetes` `Linux` `SSH` `OAuth2 Proxy` `Blue Prism` `SQL` `Python` `TypeScript`
