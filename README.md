@@ -18,7 +18,7 @@ I keep applications running for the teams that build them. At **Komerční banka
 
 `Kubernetes` `Linux` `Python` `Docker` `Javascript`
 
-Off the clock I build small things: a [docs-to-Markdown scraper](https://github.com/elarkaso/spa2md), a [League of Legends scouting tool](https://github.com/elarkaso/lolscout) or a [minimalist to-do app](https://github.com/elarkaso/onward)
+Off the clock I build small things: a [docs-to-Markdown scraper](https://github.com/elarkaso/spa2md), a [League of Legends scouting tool](https://github.com/elarkaso/lolscout) or a [minimalist to-do app](https://github.com/elarkaso/onward) </br>
 Onward is currently deployed on my homelab being a big help in my day-to-day organization
 
 <br>
