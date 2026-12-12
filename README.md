@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/terminal.svg" alt="$ whoami → Jan Wirth, Site Reliability / DevOps Engineer @ Komerční banka. $ cat ~/.motto → From humanities to computers. Somehow. $ kubectl get pod kubestronaut → 1/5 ready, ContainerCreating">
+  <img src="assets/terminal.svg" alt="$ whoami → Jan Wirth, Site Reliability / DevOps Engineer. $ cat ~/.funfact → One time I tried to explain Kubernetes to someone. Then we both didn't understand. $ kubectl get pod kubestronaut → 1/5 ready, ContainerCreating">
 </div>
 
 <br>
 
-I keep applications running for the teams that build them. At **Komerční banka** I started out watching critical banking systems as a data operator; today I own the application infrastructure and deployments of three development teams.
+I keep applications running for the teams that build them. I started out watching critical banking systems as a data operator; today I own the application infrastructure and deployments of three development teams.
 
 #### Now
 
