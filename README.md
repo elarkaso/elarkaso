@@ -6,7 +6,7 @@
 
 I keep applications running for the teams that build them. I started out watching critical banking systems as a data operator; today I own the application infrastructure and deployments of three development teams.
 
-#### Now
+### `$ cat about.md`
 
 - Running Kubernetes-based and Blue Prism workloads: troubleshooting, incident resolution, reliability
 - Owning deployment processes together with the dev teams; securing access with OAuth2 Proxy
@@ -14,9 +14,11 @@ I keep applications running for the teams that build them. I started out watchin
 - Studying Software Development at Unicorn University
 - On the way to Kubestronaut: KCNA done, four certs to go
 
-#### Toolbox
+### `$ cat stack.md`
 
 `Kubernetes` `Linux` `Python` `Docker` `Javascript`
+
+### `$ cat projects.md`
 
 Off the clock I build small things: a [docs-to-Markdown scraper](https://github.com/elarkaso/spa2md), a [League of Legends scouting tool](https://github.com/elarkaso/lolscout) or a [minimalist to-do app](https://github.com/elarkaso/onward) </br>
 Onward is currently deployed on my homelab being a big help in my day-to-day organization
