@@ -3,12 +3,10 @@
 </div>
 
 <br>
+### `$ cat about.md`
 
 I keep applications running for the teams that build them. I started out watching critical banking systems as a data operator. </br>
 Today I own the application infrastructure and deployments of three development teams.
-
-### `$ cat about.md`
-
 - Running Kubernetes-based and Blue Prism workloads: troubleshooting, incident resolution, reliability
 - Owning deployment processes together with the dev teams; securing access with OAuth2 Proxy
 - Hunting manual toil worth automating
